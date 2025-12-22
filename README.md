@@ -19,9 +19,9 @@ Voici les langages que j'utilise fréquemment :
 
 ## Projets
 
-### KZ DEV
-_KZ Dev est une boutique tebex de dev fiveM avec des script parfois gratuits et d'autres payants !_
-- **Technologies utilisées :** LUA, JavaScript, HTML, CSS
+### NewSide FA
+_NewSide FA est un serveur fiveM freeaccess français !_
+- **discord.gg/new-side**
 
 ![FiveM](https://img.shields.io/badge/%7C%20FiveM-pink?style=for-the-badge&logo=fiveM&logoColor=black)
 
