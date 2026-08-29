@@ -19,9 +19,9 @@ Voici les langages que j'utilise fréquemment :
 
 ## Projets
 
-### NewSide FA
-_NewSide FA est un serveur fiveM freeaccess français !_
-- **discord.gg/new-side**
+### Alyra FA
+_Alyra FA est un serveur fiveM freeaccess français !_
+- **discord.gg/alyra**
 
 ![FiveM](https://img.shields.io/badge/%7C%20FiveM-pink?style=for-the-badge&logo=fiveM&logoColor=black)
 
