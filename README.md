@@ -2,7 +2,6 @@
 
 ![Snobix' photo de profil ](https://i.ibb.co/dmMhf9B/yzb3oway5iv81.png)
 
-![Follower on YouTube](https://img.shields.io/youtube/channel/subscribers/UC-g6RYebCBAJ_q6YDfcL87Q?style=social)
 
 
 
@@ -16,14 +15,6 @@ Voici les langages que j'utilise fréquemment :
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![LUA](https://img.shields.io/badge/LUA-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-
-## Projets
-
-### Alyra FA
-_Alyra FA est un serveur fiveM freeaccess français !_
-- **discord.gg/alyra**
-
-![FiveM](https://img.shields.io/badge/%7C%20FiveM-pink?style=for-the-badge&logo=fiveM&logoColor=black)
 
 
 
