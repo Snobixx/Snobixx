@@ -1,6 +1,6 @@
 # Bienvenue sur le GitHub de Snobix' 
 
-![Snobix' photo de profil ](https://i.ibb.co/dmMhf9B/yzb3oway5iv81.png)
+![Snobix' photo de profil ](https://avatars.githubusercontent.com/u/173078487?v=4)
 
 
 
